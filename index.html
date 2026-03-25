@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Foto dan video Anda di Instagram memiliki watermark? ini saatnya Anda menghilangkan seluruh watermark pada ketiga media Anda menggunakan tool ini.">
+  <title>InstaSave — Download Instagram Foto & Video Tanpa Watermark</title>
+  <link rel="icon" href="assets/ig.jpeg" type="image/x-icon" sizes="16x16">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i class="fab fa-instagram"></i>
+      InstaSave
+    </div>
+    <span class="header-badge"><i class="fas fa-check"></i> Gratis</span>
+  </header>
+
+  <main>
+    <div class="hero-text">
+      <h1>Download Instagram<br>Foto & Video</h1>
+      <p>Selain menyediakan jasa unduhan gratis pada video Tiktok, kami juga menyediakan jasa unduhan gratis pada Anda menggunakan tool InstaSave yang dimana foto dan video dari Instagram dapat Anda unduh tanpa adanya watermark.</p>
+      <br><p><strong>Fast</strong> | <strong>Safe</strong> | <strong>Work 100%</strong></p>
+      <div class="media-badges">
+        <span class="media-badge"><i class="fas fa-image"></i> Foto</span>
+        <span class="media-badge"><i class="fas fa-video"></i> Video / Reels</span>
+        <span class="media-badge"><i class="fas fa-layer-group"></i> Carousel</span>
+      </div>
+    </div>
+
+    <div class="input-card">
+      <div class="input-row">
+        <i class="fab fa-instagram input-icon"></i>
+        <input type="text" id="urlInput" placeholder="https://www.instagram.com/p/... atau https://www.instagram.com/reel/..." autocomplete="off">
+        <button class="btn-go" id="btnGo">
+          <i class="fas fa-arrow-right"></i>
+          <span>Proses</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="cooldown-box" id="cooldownBox">
+      <div class="cooldown-icon">
+        <i class="fas fa-hourglass-half"></i>
+      </div>
+      <div class="cooldown-content">
+        <div class="cooldown-title">Cooldown Active</div>
+        <div class="cooldown-text">Untuk menghindari spam, harap tunggu sebelum download lagi</div>
+      </div>
+      <div class="cooldown-timer" id="cooldownTimer">00:00</div>
+    </div>
+
+    <div class="status" id="statusEl"></div>
+
+    <div class="result" id="resultEl">
+      <div class="media-wrap" id="mediaWrap"></div>
+      <div class="meta" id="metaEl">
+        <span><i class="fas fa-user"></i> <span id="username">-</span></span>
+        <span><i class="far fa-clock"></i> <span id="date">-</span></span>
+        <span><i class="fas fa-heart"></i> <span id="likes">-</span></span>
+        <span><i class="fas fa-circle-check" style="color:#16a34a"></i> No watermark</span>
+      </div>
+      <div class="dl-section">
+        <div class="dl-label">Unduh Media</div>
+        <button class="btn-download" id="btnDownload">
+          <i class="fas fa-download"></i>
+          <span>Download Media</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <i class="fas fa-info-circle"></i>
+      <span>
+        <strong>Cara menggunakan:</strong> Salin link Instagram post, reel, atau carousel, paste di atas, klik Proses.
+        Media akan ditampilkan tanpa watermark dan siap diunduh dalam kualitas asli.
+        <br><br>
+        <strong>⚠️ Cooldown:</strong> Setiap unduhan akan dikenakan masa tunggu 45 detik untuk mencegah spam dan menjaga stabilitas server.
+      </span>
+    </div>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 InstaSave | Putra</span>
+    <div class="footer-links">
+      <a href="#">FAQ</a>
+      <a href="#">Kontak</a>
+    </div>
+  </footer>
+
+  <div class="dl-overlay" id="dlOverlay">
+    <div class="dl-box">
+      <i class="fas fa-cloud-arrow-down"></i>
+      <h4>Mengunduh Media</h4>
+      <p id="dlText">Mempersiapkan file...</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="dlFill" style="width:0%"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>  
+
+</body>
+</html>
